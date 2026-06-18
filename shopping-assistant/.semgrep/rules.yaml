@@ -1,0 +1,7 @@
+rules:
+  - id: detect-hardcoded-google-api-key
+    pattern-regex: 'AIzaSy[A-Za-z0-9_\-]*'
+    message: "A hardcoded Google API key prefix has been detected. Hardcoding credentials poses a severe security risk. Please retrieve credentials dynamically using environment variables or a Secret Manager instead."
+    languages:
+      - python
+    severity: ERROR
